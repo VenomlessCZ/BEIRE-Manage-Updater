@@ -1,35 +1,35 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "0.27.6",
+  "version": "0.27.7",
   "full": {
-    "url": "https://github.com/VenomlessCZ/BEIRE-Manage-Updater/releases/download/v0.27.6/TPM_Manager_0.27.6_Public_Full_Update_Windows_x64.zip",
-    "sha256": "66516d3000a7738dc22d2c8d884de048d1f76358a050a3c603dca4aeb88a95ce",
-    "size": 50123071
+    "url": "https://github.com/VenomlessCZ/BEIRE-Manage-Updater/releases/download/v0.27.7/TPM_Manager_0.27.7_Public_Full_Update_Windows_x64.zip",
+    "sha256": "f3238ecb278859cf32d852d0130a959cbb610ce852e1782a312a6177a84ddbd2",
+    "size": 50123452
   },
   "incremental": {
-    "from_version": "0.27.5",
-    "url": "https://github.com/VenomlessCZ/BEIRE-Manage-Updater/releases/download/v0.27.6/TPM_Manager_0.27.6_AI_Foundation_Windows_x64_Update.zip",
-    "sha256": "c1f68f863d6f8c285d14a9bf0673f658b479839ed55fc1dfc8b19bde42a16c7a",
-    "size": 159744
+    "from_version": "0.27.6",
+    "url": "https://github.com/VenomlessCZ/BEIRE-Manage-Updater/releases/download/v0.27.7/TPM_Manager_0.27.7_AI_Admin_Identity_Hotfix_Windows_x64_Update.zip",
+    "sha256": "2617dfa3d952faa3d7c00a01fe293cd745d89c7d5fa6ec3910ed79897251e775",
+    "size": 65799
   },
   "installer": {
-    "url": "https://github.com/VenomlessCZ/BEIRE-Manage-Updater/releases/download/v0.27.6/BEIRE_TPM_Setup.exe",
-    "sha256": "9351b933eb91db3216f4f833918ca6bf9cbe18fdb2bef5690cfbf7434628f248",
+    "installer_revision": "0.27.7-r0",
     "mode": "online",
-    "installer_revision": "0.27.6-r0",
     "size": 2186240,
-    "installer_version": "0.27.6",
-    "architecture": "Windows x64"
+    "sha256": "39b0ba0ef0da71b96a8310f7d367bcfdaf7974891337652fa24f99296d6bb811",
+    "architecture": "Windows x64",
+    "url": "https://github.com/VenomlessCZ/BEIRE-Manage-Updater/releases/download/v0.27.7/BEIRE_TPM_Setup.exe",
+    "installer_version": "0.27.7"
   },
   "offline_installer": {
+    "installer_version": "0.27.7",
+    "bundled_version": "0.27.7",
+    "url": "https://github.com/VenomlessCZ/BEIRE-Manage-Updater/releases/download/v0.27.7/BEIRE_TPM_Offline_Setup.exe",
+    "sha256": "1709ed4b66570a5c373c70acfcbfad9656edec0303ab6c714f19f49b8296c623",
     "architecture": "Windows x64",
+    "size": 345721856,
     "mode": "offline",
-    "url": "https://github.com/VenomlessCZ/BEIRE-Manage-Updater/releases/download/v0.27.6/BEIRE_TPM_Offline_Setup.exe",
-    "installer_version": "0.27.6",
-    "bundled_version": "0.27.6",
-    "size": 345721344,
-    "installer_revision": "0.27.6-r0",
-    "sha256": "4ffc3c0c2516eecdd1818b84444f137439314de620b9e3b08f7ea0e4945708d9"
+    "installer_revision": "0.27.7-r0"
   }
 }
